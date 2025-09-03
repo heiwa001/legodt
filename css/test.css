@@ -1,0 +1,151 @@
+.flex {
+  display: flex;
+}
+
+.loved-section {
+  /* background: pink; */
+  max-width: 1920px;
+
+  .inner {
+    width: 1680px;
+    border: 1px solid;
+    margin: 0 auto;
+
+    h2 {
+      text-align: center;
+      font-size: 60px;
+      font-weight: 800;
+      color: #ef4dea;
+    }
+
+    .item-wrap {
+      > .flex {
+        gap: 20px 40px;
+        margin-top: 80px;
+      }
+
+      .card {
+        position: relative;
+
+        .number {
+          font-size: 64px;
+          font-weight: 700;
+          position: absolute;
+          top: 0px;
+          left: 20px;
+          z-index: 1;
+          transform: translate(0%, -50%);
+        }
+
+        .img-box {
+          position: relative;
+          border-radius: 16px;
+          overflow: hidden;
+          background: #fff;
+
+
+          .hover-img {
+            position: absolute;
+            top: 0;
+            opacity: 0;
+          }
+
+          &:hover .hover-img {
+            opacity: 1;
+          }
+        }
+
+        .text-box {
+          margin: 24px 24px 0 24px;
+
+          .title {
+            font-size: 16px;
+          }
+
+          .price-wrap {
+            margin-top: 10px;
+
+            .left {
+              gap: 4px;
+              flex-grow: 1;
+
+              .price {
+                font-weight: 500;
+              }
+
+              .dc {
+                color: #d3d3d3;
+                font-size: 14px;
+                text-decoration: line-through;
+              }
+            }
+
+            .sale {
+              color: #ef4dea;
+              font-weight: 500;
+            }
+          }
+
+          .add {
+            margin-top: 16px;
+
+            a {
+              font-weight: 700;
+              text-decoration: underline;
+
+              &::after {
+                content: "+";
+                margin-left: 2px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .more-btn{
+        margin-top: 120px;
+        line-height: 20px;
+        
+        .more-link {
+            background: #ef4dea;
+            padding: 16px 40px;
+            border-radius: 40px;
+            color: #fff; 
+            display: flex;
+            gap: 20px;
+            width: fit-content;
+            margin: 0 auto;
+
+            
+            .more-hidden{
+                overflow: hidden;
+                display: inline-block;
+
+                .obj{
+                    position: relative;
+                    transform:translateY(-0px);
+                    display: inline-block;
+                    transition: ease 0.3s;
+
+                    &::after {
+                    content: 'more';
+                    position: absolute;
+                    bottom: -20px;
+                    left: 0;
+                }
+                }
+            }
+
+            .plus {
+                line-height: 22px;
+                display: inline-block;
+            }
+
+            &:hover .obj{
+                      transform:translateY(-20px);
+            }: ;
+        }
+    }
+  }
+}
